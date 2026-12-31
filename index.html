@@ -33,13 +33,18 @@ header b{font-weight:600;margin-right:auto;line-height:1.2}header nav{display:fl
 header .btn{min-height:44px;padding:0 20px}
 @media(max-width:860px){header nav{display:none}}
 .hero{padding:0;background:var(--dusk);color:#fff}
-.hero .in{padding-block:clamp(44px,7vw,96px);display:grid;grid-template-columns:minmax(0,1.25fr) minmax(0,1fr);gap:20px 56px;align-items:end}
+.hero video{width:min(100%,calc(66vh*2.388));margin-inline:auto;aspect-ratio:1920/804;object-fit:cover;background:#000}.hero video:fullscreen{object-fit:contain;width:100%}
+.cap{width:min(100%,calc(66vh*2.388));margin-inline:auto;padding:4px 18px 0;display:flex;flex-wrap:wrap;justify-content:space-between;align-items:center;gap:0 24px;font-size:15px;line-height:1.4;color:#cfd8e6}.cap a{color:#fff;font-weight:600;min-height:44px;display:flex;align-items:center}
+.hero .in{padding-block:clamp(24px,3vw,40px) clamp(40px,5vw,72px);display:grid;grid-template-columns:minmax(0,1.25fr) minmax(0,1fr);gap:20px 56px;align-items:start}
 h1{font-size:clamp(34px,5.2vw,64px)}.hero p{font-size:clamp(18px,1.6vw,21px)}.acts{display:flex;flex-wrap:wrap;gap:12px;margin-top:22px}
 @media(max-width:860px){.hero .in{grid-template-columns:1fr}}
 </style>
-<header><div class="in"><b>New Edmonds Boys &amp; Girls Club</b><nav aria-label="Page sections"><a href="#impact">Impact</a><a href="#video">Video</a><a href="#explore">Explore in 3D</a><a href="#inside">Inside</a><a href="#story">Story</a><a href="#questions">Questions</a></nav><a class="btn" href="#give">Donate</a></div></header>
+<header><div class="in"><b>New Edmonds Boys &amp; Girls Club</b><nav aria-label="Page sections"><a href="#impact">Impact</a><a href="#explore">Explore in 3D</a><a href="#inside">Inside</a><a href="#story">Story</a><a href="#questions">Questions</a></nav><a class="btn" href="#give">Donate</a></div></header>
 <main>
-<section class="hero">
+<section class="hero" id="video">
+<!-- To change the video, replace media/tour.mp4 (plays on the page) and media/tour-full.mp4 (the download) -->
+<video id="film" controls playsinline preload="none" poster="media/aerial.jpg" aria-label="Video tour of the new club"><source src="media/tour.mp4" type="video/mp4">Your browser can't play this video. <a href="media/tour.mp4">Download it</a>.</video>
+<div class="cap"><span>Artist's impression. Planting, furnishings and surroundings are illustrative.</span><a href="media/tour-full.mp4" download="New Edmonds Boys and Girls Club tour.mp4">Download the video</a></div>
 <div class="in"><h1>The New Edmonds Boys &amp; Girls Club</h1><div><p>A full-size gym, classrooms and community space for local kids and families, planned to open in fall 2027 at Civic Center Playfield. The campaign still needs about <span data-c="leftShort">$1.3 million</span> to finish it.</p><div class="acts"><a class="btn" href="#give">Help finish the building</a><a class="btn alt" href="#explore">Walk around it in 3D</a></div></div></div></section>
 
 <style>
@@ -68,16 +73,6 @@ h1{font-size:clamp(34px,5.2vw,64px)}.hero p{font-size:clamp(18px,1.6vw,21px)}.ac
 <div class="need"><div><h3>Who the new building is for</h3><p class="small">Students in the Edmonds School District the club wants to reach</p><ul><li><b>7,800</b> from low-income families, who need affordable child care<i style="width:100%"></i></li><li><b>3,300</b> learning English, with reading and STEM support<i style="width:42.3%"></i></li><li><b>Nearly 400</b> without a stable home, who need a safe place and extra help<i style="width:5.1%"></i></li></ul></div>
 <div class="back"><b>$10.32</b><p>in benefits to kids, families and society for every $1 invested in Boys &amp; Girls Clubs.</p><p class="small">National figure for all clubs, from a <a href="https://www.bgca.org/wp-content/uploads/2026/07/Natl-Impact-Brief-Family-Community.pdf">2024 study by Ecotone Analytics</a> for Boys &amp; Girls Clubs of America.</p></div></div>
 <p class="small" style="margin-top:28px">Local figures from the club's <a href="https://bgcsc.org/clubs/edmonds/">Edmonds page</a> and <a href="https://bgcsc.org/edmonds-club-capital-campaign/">campaign page</a>, and <a href="https://myedmondsnews.com/2026/06/supporters-bid-farewell-to-edmonds-boys-girls-club-building-in-ceremonial-demolition/">My Edmonds News</a>, December 2026.</p></div></section>
-
-<style>
-#video{background:var(--dusk);color:#fff}#video .lead{color:#cfd8e6}#video video{margin-top:28px;background:#000;aspect-ratio:16/9}
-#video .small{color:#cfd8e6;margin-top:12px}
-</style>
-<section id="video"><div class="in"><h2>Take the video tour</h2><p class="lead">Half a minute around the outside, from evening sun to lights on at dusk.</p>
-<!-- To change the video, replace media/tour.mp4 (plays on the page) and media/tour-full.mp4 (the download) -->
-<video id="film" controls playsinline preload="none" poster="media/poster.jpg"><source src="media/tour.mp4" type="video/mp4">Your browser can't play this video. <a href="media/tour.mp4">Download it</a>.</video>
-<div class="acts"><a class="btn alt" href="media/tour-full.mp4" download="New Edmonds Boys and Girls Club tour.mp4">Download the video</a></div>
-<p class="small">Artist's impression. Planting, furnishings and surroundings are illustrative.</p></div></section>
 
 <style>
 #explore{padding-bottom:0}#stage{position:relative;height:min(66vh,680px);min-height:360px;margin-top:28px;background:#dfeaf3;overflow:hidden}
