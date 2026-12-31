@@ -1,12 +1,12 @@
 /* Campaign totals: change these three lines and the whole page updates. */
 const CAMPAIGN = {
-  raised: 8145269,
+  raised: 8813427,
   goal: 9436350,
   asOf: 'December 31, 2026',
 };
 {
 const usd=n=>'$'+Math.round(n).toLocaleString('en-US'),{raised,goal,asOf}=CAMPAIGN,left=Math.max(0,goal-raised),k=Math.min(1,raised/goal);
-const val={raised:usd(raised),goal:usd(goal),left:usd(left),leftShort:left>=1e6?`$${(left/1e6).toFixed(1).replace(/\.0$/,'')} million`:usd(left),pct:Math.floor(k*100)+'%',asOf};
+const val={raised:usd(raised),goal:usd(goal),left:usd(left),leftShort:left>=1e6?`$${(left/1e6).toFixed(1).replace(/\.0$/,'')} million`:usd(left>=1e5?Math.round(left/1e4)*1e4:left),pct:Math.floor(k*100)+'%',asOf};
 document.querySelectorAll('[data-c]').forEach(e=>e.textContent=val[e.dataset.c]);
 
 /* court: the ball travels from the left baseline to the right hoop */
