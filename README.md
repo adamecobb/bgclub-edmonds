@@ -5,7 +5,7 @@ A public website about the new club planned at 310 6th Avenue N, Edmonds, Washin
 ## Updating it
 
 - **Campaign totals:** edit the three lines at the top of `site.js` (`raised`, `goal`, `asOf`). The whole page updates.
-- **Video:** replace `media/tour.mp4`. Keep files under 100 MB.
+- **Video:** replace `media/tour.mp4` (plays on the page) and `media/tour-full.mp4` (the download). Keep files under 100 MB.
 - **Words and links:** edit `index.html`.
 
 ## Files

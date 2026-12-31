@@ -28,6 +28,11 @@ document.getElementById('p2').innerHTML=[['Open to gym below',0,0,69.5,101.3,'#f
 const G=[100,250,1000,5000,10000,50000],mx=Math.log(left/G[0]+1);
 document.getElementById('gaps').innerHTML=G.map(a=>{const n=Math.ceil(left/a);return `<li><b>${usd(a)}</b><span><i style="width:${Math.max(1,60*n/Math.ceil(left/G[0]))}%"></i>${n.toLocaleString('en-US')} gifts</span></li>`}).join('');
 
+/* share, and a year-end note that shows only on December 29 to 31, 2026 */
+const sh=document.getElementById('share');
+sh.onclick=async()=>{const url=location.href.split('#')[0];try{if(navigator.share)await navigator.share({title:document.title,url});else{await navigator.clipboard.writeText(url);sh.textContent='Link copied'}}catch(e){if(e.name!=='AbortError')sh.textContent=url}};
+const now=new Date();document.getElementById('yearend').hidden=!(now.getFullYear()===2026&&now.getMonth()===11&&now.getDate()>=29);
+
 /* load the 3D model only when someone scrolls near it */
 const wait=document.getElementById('wait'),add=s=>new Promise((y,n)=>{const e=document.createElement('script');e.src=s;e.onload=y;e.onerror=n;document.body.append(e)});
 const load=()=>{wait.textContent='Loading the 3D model…';add('lib/three.min.js').then(()=>add('lib/OrbitControls.js')).then(()=>add('model.js')).catch(()=>{wait.textContent='The 3D model could not load. Try reloading the page.'})};
