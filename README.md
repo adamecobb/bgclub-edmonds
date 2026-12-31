@@ -1,4 +1,4 @@
-# Edmonds' New Boys & Girls Club Building
+# The New Edmonds Boys & Girls Club
 
 A public website about the new club planned at 310 6th Avenue N, Edmonds, Washington: a 3D walk-around, a video tour, simple floor plans, and how to help fund it.
 
